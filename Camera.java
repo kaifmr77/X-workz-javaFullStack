@@ -1,44 +1,23 @@
-class Camera {
-    static boolean isRecording;
+class Camera{
 
-    static boolean onOrOff() {
-        if (isRecording == false) {
-            isRecording = true;
-            System.out.println("Camera is turned ON");
-        } else if (isRecording == true) {
-            isRecording = false;
-            System.out.println("Camera is turned OFF");
-        }
-        return isRecording;
-    }
-	 static void increaseZoom() {
-        System.out.println("increaseZoom is invoked..");
-        System.out.println("no of arg:" + 0);
-        if (isRecording == true) {
-            if (zoomLevel < maxZoom) {
-                zoomLevel = zoomLevel + 1;
-                System.out.println("Zoom Level: " + zoomLevel);
-            } else {
-                System.out.println("Maximum zoom reached...");
-            }
-        } else {
-            System.out.println("Camera is OFF. Please switch ON.");
-        }
+    static double getPrice(){
+        System.out.println("Fetching camera price..");
+        return 72000.00;
     }
 
-      static void decreaseZoom() {
-        System.out.println("decreaseZoom is invoked..");
-        System.out.println("no of arg:" + 0);
-        if (isRecording == true) {
-            if (zoomLevel > minZoom) {
-                zoomLevel = zoomLevel - 1;
-                System.out.println("Zoom Level: " + zoomLevel);
-            } else {
-                System.out.println("Minimum zoom reached...");
-            }
-        } else {
-            System.out.println("Camera is OFF. Please switch ON.");
-        }
+    static String getBrand(){
+        return "Canon";
+    }
+
+    static String getResolution(){
+        return "24MP";
+    }
+
+    static String getSensor(){
+        return "CMOS";
+    }
+
+    static String getMadeIn(){
+        return "Japan";
     }
 }
-

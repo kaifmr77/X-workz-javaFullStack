@@ -1,25 +1,37 @@
-class SanitizerExecutor {
+class TrafficSignal{
 
-	public static void main(String[] args) {
+	int signalId;
+	String location;
+	int redDuration;
+	int yellowDuration;
+	int greenDuration;
+	boolean hasCamera;
+	boolean hasSensor;
+	boolean isOperational;
 
-		Sanitizer ref = new Sanitizer();
+	String areaName;
+	String signalType;
+	String installedBy;
+	String powerSource;
+	String controllerType;
 
-		ref.sanitizerId = 901;
-		ref.brand = "Dettol";
-		ref.price = 99.0;
-		ref.quantity = 3;
-		ref.fragrance = "Lemon";
-		ref.isAvailable = true;
-		ref.isAlcoholBased = true;
-		ref.isPocketSize = true;
+	int installationYear;
+	int maintenanceInterval;
+	int laneCount;
 
-		System.out.println("The sanitizerId is: " + ref.sanitizerId);
-		System.out.println("The brand is: " + ref.brand);
-		System.out.println("The price is: " + ref.price);
-		System.out.println("The quantity is: " + ref.quantity);
-		System.out.println("The fragrance is: " + ref.fragrance);
-		System.out.println("Is available: " + ref.isAvailable);
-		System.out.println("Is alcohol based: " + ref.isAlcoholBased);
-		System.out.println("Is pocket size: " + ref.isPocketSize);
+	double voltage;
+	double brightnessLevel;
+	double rating;
+
+	boolean hasTimerDisplay;
+	boolean hasPedestrianButton;
+	boolean isSolarPowered;
+
+	String country;
+	String city;
+	String junctionName;
+
+	TrafficSignal(){
+		System.out.println("Constructor using non static variables");
 	}
 }

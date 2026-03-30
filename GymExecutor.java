@@ -4,18 +4,18 @@ class GymExecutor{
 	  gym.addEquipment("Treadmill");
 	  gym.addEquipment("Dumbbells");
 	  gym.addEquipment("Bench press");
-	  gym.addEquipment("statiionary cycle");
-	  gym.addEquipment("yoga mat");
-	  gym.addEquipment("counter weights");
-	  gym.addEquipment("iron bars");
-	  gym.addEquipment("barbells");
-	  gym.addEquipment("kettlebells");
-	  gym.addEquipment("resistance bands");
-	  gym.addEquipment("Leg Press Machine");
-	  gym.addEquipment("Chest Press Machine");
-	  gym.addEquipment("Lat Pulldown Machine");
-	  gym.addEquipment("Smith Machine");
 	 
-	  gym.getEquipments();
+	  
+	  gym.getEquipmentDetails();
+	  
+	  gym.getNameByIndex(1);
+	  
+	  gym.getIndexByName("Bench press");
+
+	  gym.UpdateGymName("Treadmill" , "Runmill");
+
+	  gym.deleteitemName("Dumbbells");
+
+	  gym.getEquipmentDetails();
 	  }
 	}

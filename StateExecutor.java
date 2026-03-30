@@ -1,18 +1,23 @@
-class StateExecutor {
-    public static void main(String[] args) {
+class StateExecutor{
+   public static void main(String[] states){
+      States state = new States();
+	  state.addStatesNames("Karnataka");
+	  state.addStatesNames("TamilNadu");
+	  state.addStatesNames("Kerala");
+	  state.addStatesNames("Andhra pradesh");
+	  state.addStatesNames("Madhya pradesh");
+	  
+	  state.getStateNames();
+	  
+	  state.getNameByIndex(0);
+	  
+	  state.getIndexByName("Karnataka");
 
-        State state = new State();
+	  state.updateAppName("Kerala", "Rajajinagar");
 
-        state.addHighwayName("NH44");
-        state.addHighwayName("NH75");
-        state.addHighwayName("NH48");
-        state.addHighwayName("NH69");
-        state.addHighwayName("NH50");
-        state.addHighwayName("NH367");
-        state.addHighwayName("NH150A");
-        state.addHighwayName("NH948");
-        state.addHighwayName("NH766");
-
-        state.getHighwayNames();
-    }
-}
+	  state.deleteStatesName("TamilNadu");
+	  
+	   state.getStateNames();
+	  
+	 }
+ }

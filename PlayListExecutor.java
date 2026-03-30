@@ -1,24 +1,22 @@
-class PlayListExecutor {
-    public static void main(String[] args) {
+class PlayListExecutor{
+ public static void main(String[] args){
+   PlayList playlist = new PlayList();
+   playlist.addSong("Ranavikrama");
+   playlist.addSong("Chuttamalle");
+   playlist.addSong("Tum Hi Ho");
+   
+   
+   playlist.getDetails();
+   
+   playlist.getNameByIndex(2);
+   
+   playlist.getIndexByName("Ranavikrama");
 
-        PlayList playlist = new PlayList();
+   playlist.UpdatedName("Ranavikrama", "Gajakesari");
 
-        playlist.addSong("Shape of You");
-        playlist.addSong("Blinding Lights");
-        playlist.addSong("Believer");
-        playlist.addSong("Faded");
-        playlist.addSong("Closer");
-        playlist.addSong("Levitating");
-        playlist.addSong("Perfect");
-        playlist.addSong("Havana");
-        playlist.addSong("Senorita");
-        playlist.addSong("Stay");
-        playlist.addSong("Peaches");
-        playlist.addSong("Counting Stars");
-        playlist.addSong("Thunder");
-        playlist.addSong("On My Way");
-        playlist.addSong("Love Me Like You Do");
+   playlist.deletePlaylist("Gajakesari");
 
-        playlist.getSongs();
-    }
-}
+   playlist.getDetails();
+   
+  }
+ }
